@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { RxHamburgerMenu } from "react-icons/rx";
 // import { Menubar, MenubarContent, MenubarGroup, MenubarItem, MenubarMenu, MenubarSeparator, MenubarShortcut, MenubarTrigger } from "../ui/menubar";
 import {
     NavigationMenu,
@@ -8,12 +9,14 @@ import {
     NavigationMenuList,
     NavigationMenuTrigger,
 } from "../ui/navigation-menu"
+import { Switch } from "../ui/switch";
+import { Button } from "../ui/button";
 
 
 const NavBar = () => {
     return (
-        <header className="py-4">
-            <nav className="max-w-7xl mx-auto flex justify-between">
+        <header className="py-4 shadow-md">
+            <nav className="max-w-7xl mx-auto flex justify-between items-center">
                 {/* logo */}
                 <div>
                     <Link className="font-extrabold text-black" href="/">N<samp className="text-emerald-800">EXT </samp >N<samp className="text-emerald-800">EWS</samp></Link>
@@ -38,16 +41,15 @@ const NavBar = () => {
                             </MenubarContent>
                         </MenubarMenu>
                     </Menubar> */}
-                    <NavigationMenu className="">
+                    <NavigationMenu className="hidden lg:flex">
                         <NavigationMenuList>
                             <NavigationMenuItem className="flex">
-                                    <NavigationMenuLink>Link</NavigationMenuLink>
-                                    <NavigationMenuLink>Link</NavigationMenuLink>
-                                    <NavigationMenuLink>Link</NavigationMenuLink>
+                                <NavigationMenuLink href="">Link</NavigationMenuLink>
+                                <NavigationMenuLink>Link</NavigationMenuLink>
                             </NavigationMenuItem>
                         </NavigationMenuList>
                     </NavigationMenu>
-                    <NavigationMenu className="">
+                    <NavigationMenu className="hidden lg:flex">
                         <NavigationMenuList>
                             <NavigationMenuItem className="flex">
                                 <NavigationMenuTrigger>Item One</NavigationMenuTrigger>
@@ -56,11 +58,25 @@ const NavBar = () => {
                                     <NavigationMenuLink>Link</NavigationMenuLink>
                                     <NavigationMenuLink>Link</NavigationMenuLink>
                                 </NavigationMenuContent>
+                                <NavigationMenuLink>Link</NavigationMenuLink>
+                                <NavigationMenuLink>Link</NavigationMenuLink>
                             </NavigationMenuItem>
                         </NavigationMenuList>
                     </NavigationMenu>
                 </div>
-                {/* mood switcher and lkogin button */}
+                {/* mode switcher and lkogin button */}
+                <div className="hidden mg:flex items-center space-x-4 ">
+                    <div className="flex items-center">
+                        <span className="mr-2">Dark Mode</span>
+                        <Switch />
+                    </div>
+                    <Button variant="default" size="sm">Login</Button>
+                </div>
+                        {/* mobile hamber menu */}
+                <div className="lg:hidden">
+                    <Button variant="default" size="sm"><RxHamburgerMenu />
+</Button>
+                </div>
                 {/* https://www.youtube.com/watch?v=PyOFeo6v-Iw */}
             </nav>
         </header>
