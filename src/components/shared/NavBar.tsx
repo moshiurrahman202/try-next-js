@@ -40,32 +40,33 @@ const NavBar = () => {
                                 </MenubarGroup>
                             </MenubarContent>
                         </MenubarMenu>
-                    </Menubar> */}
-                    <NavigationMenu className="hidden lg:flex">
+                    </Menubar> className="hidden lg:flex" */}
+                    <NavigationMenu >
                         <NavigationMenuList>
-                            <NavigationMenuItem className="flex">
-                                <NavigationMenuLink href="">Link</NavigationMenuLink>
-                                <NavigationMenuLink>Link</NavigationMenuLink>
+                            <NavigationMenuItem className="">
+                                <NavigationMenuLink href="/news">News</NavigationMenuLink>
                             </NavigationMenuItem>
                         </NavigationMenuList>
                     </NavigationMenu>
-                    <NavigationMenu className="hidden lg:flex">
+                    {/* className="hidden lg:flex" */}
+                    <NavigationMenu >
                         <NavigationMenuList>
                             <NavigationMenuItem className="flex">
-                                <NavigationMenuTrigger>Item One</NavigationMenuTrigger>
+                                {/* <NavigationMenuLink href="">Link</NavigationMenuLink> */}
+                                <NavigationMenuTrigger className="text-sm">Item One</NavigationMenuTrigger>
                                 <NavigationMenuContent>
                                     <NavigationMenuLink>Link</NavigationMenuLink>
                                     <NavigationMenuLink>Link</NavigationMenuLink>
                                     <NavigationMenuLink>Link</NavigationMenuLink>
                                 </NavigationMenuContent>
-                                <NavigationMenuLink>Link</NavigationMenuLink>
-                                <NavigationMenuLink>Link</NavigationMenuLink>
+                                <NavigationMenuLink href="about">About</NavigationMenuLink>
+                                <NavigationMenuLink href="contact">Contact</NavigationMenuLink>
                             </NavigationMenuItem>
                         </NavigationMenuList>
                     </NavigationMenu>
                 </div>
-                {/* mode switcher and lkogin button */}
-                <div className="hidden mg:flex items-center space-x-4 ">
+                {/* mode switcher and lkogin button hidden mg: */}
+                <div className="flex items-center space-x-4 ">
                     <div className="flex items-center">
                         <span className="mr-2">Dark Mode</span>
                         <Switch />
@@ -73,10 +74,10 @@ const NavBar = () => {
                     <Button variant="default" size="sm">Login</Button>
                 </div>
                         {/* mobile hamber menu */}
-                <div className="lg:hidden">
+                {/* <div className="lg:hidden">
                     <Button variant="default" size="sm"><RxHamburgerMenu />
 </Button>
-                </div>
+                </div> */}
                 {/* https://www.youtube.com/watch?v=PyOFeo6v-Iw */}
             </nav>
         </header>
