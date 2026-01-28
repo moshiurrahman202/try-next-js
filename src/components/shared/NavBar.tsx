@@ -1,5 +1,6 @@
+"use client"
 import Link from "next/link";
-import { RxHamburgerMenu } from "react-icons/rx";
+// import { RxHamburgerMenu } from "react-icons/rx";
 // import { Menubar, MenubarContent, MenubarGroup, MenubarItem, MenubarMenu, MenubarSeparator, MenubarShortcut, MenubarTrigger } from "../ui/menubar";
 import {
     NavigationMenu,
@@ -11,9 +12,11 @@ import {
 } from "../ui/navigation-menu"
 import { Switch } from "../ui/switch";
 import { Button } from "../ui/button";
+import { usePathname } from "next/navigation";
 
 
 const NavBar = () => {
+    const pathname = usePathname()
     return (
         <header className="py-4 shadow-md">
             <nav className="max-w-7xl mx-auto flex justify-between items-center">
@@ -44,7 +47,7 @@ const NavBar = () => {
                     <NavigationMenu >
                         <NavigationMenuList>
                             <NavigationMenuItem className="">
-                                <NavigationMenuLink><Link href="/news">News</Link></NavigationMenuLink>
+                                <NavigationMenuLink><Link href="/news" className={`${pathname === "/news" ? "text-emerald-800":"hover:text-emerald-800"}`}>News</Link></NavigationMenuLink>
                             </NavigationMenuItem>
                         </NavigationMenuList>
                     </NavigationMenu>
@@ -59,8 +62,8 @@ const NavBar = () => {
                                     <NavigationMenuLink>Link</NavigationMenuLink>
                                     <NavigationMenuLink>Link</NavigationMenuLink>
                                 </NavigationMenuContent>
-                                <NavigationMenuLink ><Link href="/about">About</Link></NavigationMenuLink>
-                                <NavigationMenuLink ><Link href="/contact">Contact</Link></NavigationMenuLink>
+                                <NavigationMenuLink ><Link href="/about" className={`${pathname === "/about" ? "text-emerald-800":"hover:text-emerald-800"}`}>About</Link></NavigationMenuLink>
+                                <NavigationMenuLink ><Link href="/contact" className={`${pathname === "/contact" ? "text-emerald-800":"hover:text-emerald-800"}`}>Contact</Link></NavigationMenuLink>
                             </NavigationMenuItem>
                         </NavigationMenuList>
                     </NavigationMenu>
