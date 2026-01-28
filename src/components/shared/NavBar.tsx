@@ -44,7 +44,7 @@ const NavBar = () => {
                     <NavigationMenu >
                         <NavigationMenuList>
                             <NavigationMenuItem className="">
-                                <NavigationMenuLink href="/news">News</NavigationMenuLink>
+                                <NavigationMenuLink><Link href="/news">News</Link></NavigationMenuLink>
                             </NavigationMenuItem>
                         </NavigationMenuList>
                     </NavigationMenu>
@@ -59,8 +59,8 @@ const NavBar = () => {
                                     <NavigationMenuLink>Link</NavigationMenuLink>
                                     <NavigationMenuLink>Link</NavigationMenuLink>
                                 </NavigationMenuContent>
-                                <NavigationMenuLink href="about">About</NavigationMenuLink>
-                                <NavigationMenuLink href="contact">Contact</NavigationMenuLink>
+                                <NavigationMenuLink ><Link href="/about">About</Link></NavigationMenuLink>
+                                <NavigationMenuLink ><Link href="/contact">Contact</Link></NavigationMenuLink>
                             </NavigationMenuItem>
                         </NavigationMenuList>
                     </NavigationMenu>
