@@ -47,23 +47,27 @@ const NavBar = () => {
                     <NavigationMenu >
                         <NavigationMenuList>
                             <NavigationMenuItem className="">
-                                <NavigationMenuLink asChild><Link href="/news" className={`${pathname === "/news" ? "text-emerald-800":"hover:text-emerald-800"}`}>News</Link></NavigationMenuLink>
+                                <NavigationMenuLink asChild><Link href="/news" className={`${pathname === "/news" ? "text-emerald-800" : "hover:text-emerald-800"}`}>News</Link></NavigationMenuLink>
                             </NavigationMenuItem>
-                        </NavigationMenuList>
-                    </NavigationMenu>
-                    {/* className="hidden lg:flex" */}
-                    <NavigationMenu >
-                        <NavigationMenuList>
+
+
+                            {/* className="hidden lg:flex" */}
+
+
                             <NavigationMenuItem className="flex">
-                                {/* <NavigationMenuLink href="">Link</NavigationMenuLink> */}
                                 <NavigationMenuTrigger className="text-sm">Item One</NavigationMenuTrigger>
                                 <NavigationMenuContent>
                                     <NavigationMenuLink>Link</NavigationMenuLink>
                                     <NavigationMenuLink>Link</NavigationMenuLink>
                                     <NavigationMenuLink>Link</NavigationMenuLink>
                                 </NavigationMenuContent>
-                                <NavigationMenuLink asChild><Link href="/about" className={`${pathname === "/about" ? "text-emerald-800":"hover:text-emerald-800"}`}>About</Link></NavigationMenuLink>
-                                <NavigationMenuLink asChild><Link href="/contact" className={`${pathname === "/contact" ? "text-emerald-800":"hover:text-emerald-800"}`}>Contact</Link></NavigationMenuLink>
+
+                            </NavigationMenuItem>
+                            <NavigationMenuItem>
+                                <NavigationMenuLink asChild><Link href="/about" className={`${pathname === "/about" ? "text-emerald-800" : "hover:text-emerald-800"}`}>About</Link></NavigationMenuLink>
+                            </NavigationMenuItem>
+                            <NavigationMenuItem>
+                                <NavigationMenuLink asChild><Link href="/contact" className={`${pathname === "/contact" ? "text-emerald-800" : "hover:text-emerald-800"}`}>Contact</Link></NavigationMenuLink>
                             </NavigationMenuItem>
                         </NavigationMenuList>
                     </NavigationMenu>
@@ -76,7 +80,7 @@ const NavBar = () => {
                     </div>
                     <Button variant="default" size="sm">Login</Button>
                 </div>
-                        {/* mobile hamber menu */}
+                {/* mobile hamber menu */}
                 {/* <div className="lg:hidden">
                     <Button variant="default" size="sm"><RxHamburgerMenu />
 </Button>
