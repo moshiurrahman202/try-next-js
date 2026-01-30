@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import banner_image from "../../../public/Sivabalan-Paintings.jpg"
+import { Button } from '../ui/button';
 
 const Banner = () => {
     return (
@@ -15,6 +16,7 @@ const Banner = () => {
                 <div className=''>
                     <h1 className='text-3xl font-bold mb-4'>this news is good for any one</h1>
                     <p className='text-gray-600 leading-relaxed'>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere facilis sed repudiandae, dolor, labore debitis, tempora assumenda dolore delectus nam qui ea? Cum ullam unde corrupti error eveniet magnam quod.</p>
+                    <Button>see more</Button>
                 </div>
             </div>
         
