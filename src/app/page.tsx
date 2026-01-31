@@ -1,6 +1,5 @@
 import Banner from "@/components/shared/Banner";
 import NewsCard from "@/components/shared/NewsCard";
-import { log } from "console";
 
 
 const Home = async() => {
@@ -15,7 +14,9 @@ const Home = async() => {
       <div>
         <h1 className="text-3xl font-semibold py-4">just header</h1>
         <div className="grid grid-cols-1 lg:grid-cols-3 md:grid-cols-3">
-          <NewsCard></NewsCard>
+          {
+            posts.map((news: NewsItem) => <NewsCard key={news._id}></NewsCard>)
+          }
         </div>
       </div>
     </div>
