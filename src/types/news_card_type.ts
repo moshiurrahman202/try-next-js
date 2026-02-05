@@ -1,5 +1,5 @@
 
-interface NewsItem {
+export interface NewsItem {
     _id: string;
     title: string;
     description: string;
@@ -10,4 +10,8 @@ interface NewsItem {
     published_at: string;
     source: string;
     categories: string[];
+}
+
+export interface NewsAsProps{
+    news: NewsItem;
 }
